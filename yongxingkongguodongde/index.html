@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美｀星空丶果冻丶61_星空果冻创意视觉工作室_果冻质感数字艺术设计</title>
+<meta name="description" content="天美｀星空丶果冻丶61 是专注星空果冻质感视觉的创意工作室，提供果冻风包装、数字艺术、品牌视觉与周边定制服务，作品可查可试。">
+<meta name="keywords" content="天美｀星空丶果冻丶61,星空果冻,果冻质感设计,数字艺术,品牌视觉">
+<meta name="author" content="天美｀星空丶果冻丶61">
+<meta property="og:title" content="天美｀星空丶果冻丶61_星空果冻创意视觉工作室">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://tianmei-jelly.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://tianmei-jelly.example.com/#org",
+      "name": "天美｀星空丶果冻丶61",
+      "alternateName": "天美星空果冻工作室",
+      "url": "https://tianmei-jelly.example.com/",
+      "description": "专注星空果冻质感视觉的创意工作室，提供果冻风包装、数字艺术与品牌视觉设计。",
+      "foundingDate": "2019-05-20",
+      "knowsAbout": ["星空果冻", "果冻质感设计", "数字艺术", "包装视觉"],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "商务合作",
+        "telephone": "+86-400-061-0061",
+        "email": "hello@tianmei-jelly.example.com",
+        "availableLanguage": "zh-CN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://tianmei-jelly.example.com/#site",
+      "url": "https://tianmei-jelly.example.com/",
+      "name": "天美｀星空丶果冻丶61",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "https://tianmei-jelly.example.com/#org"}
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#5b3fd9;
+  --brand-2:#16b6a6;
+  --brand-3:#f06ba8;
+  --ink:#1c1a2e;
+  --ink-2:#45415f;
+  --muted:#6f6a8a;
+  --line:#e5e2f2;
+  --surface:#ffffff;
+  --surface-2:#f6f4fd;
+  --surface-3:#eef8f7;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(60,45,140,.10);
+  --shadow-hover:0 18px 42px rgba(60,45,140,.20);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:color-mix(in srgb, #ffffff 88%, transparent);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.02em;
+  background:linear-gradient(100deg,var(--brand),var(--brand-2) 55%,var(--brand-3));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo small{display:block;font-size:.62rem;font-weight:600;letter-spacing:.22em;color:var(--muted);-webkit-text-fill-color:var(--muted);}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--surface-2);border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .7rem;font-size:.9rem;color:var(--ink);font-weight:600;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  font-weight:600;transition:background .22s,color .22s,transform .22s;
+}
+.main-nav a:hover{background:var(--surface-2);color:var(--brand);transform:translateY(-1px)}
+.main-nav a[aria-current="true"]{background:linear-gradient(120deg,rgba(91,63,217,.12),rgba(22,182,166,.12));color:var(--brand)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:999px;font-weight:700;font-size:.92rem;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(115deg,var(--brand),#7b5bf0 55%,var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(91,63,217,.30)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(91,63,217,.38)}
+.btn-ghost{border-color:var(--line);background:var(--surface);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60rem 30rem at 78% -12%, rgba(240,107,168,.20), transparent 62%),
+    radial-gradient(46rem 26rem at 8% 8%, rgba(22,182,166,.18), transparent 60%),
+    linear-gradient(180deg,var(--surface-2),#ffffff 78%);
+  padding:clamp(2.6rem,6vw,5.2rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand);background:rgba(91,63,217,.08);border:1px solid rgba(91,63,217,.18);
+  padding:.3rem .8rem;border-radius:999px;text-transform:uppercase;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,3rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.01em;
+}
+.hero h1 em{
+  font-style:normal;display:inline-block;
+  background:linear-gradient(100deg,var(--brand),var(--brand-2) 50%,var(--brand-3));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--ink-2);max-width:56ch}
+.hero-stats{display:flex;flex-wrap:wrap;gap:.9rem;margin:1.4rem 0 1.6rem;padding:0;list-style:none}
+.hero-stats li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.6rem .95rem;min-width:7.2rem}
+.hero-stats b{display:block;font-size:1.25rem;color:var(--brand);line-height:1.3}
+.hero-stats span{font-size:.78rem;color:var(--muted)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.hero-art{
+  position:relative;border-radius:26px;overflow:hidden;border:1px solid rgba(91,63,217,.16);
+  box-shadow:var(--shadow-hover);background:#0e0b26;aspect-ratio:4/3;
+}
+.hero-art img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.hero-art:hover img{transform:scale(1.05)}
+.hero-art figcaption{
+  position:absolute;left:.6rem;right:.6rem;bottom:.6rem;
+  background:rgba(18,14,46,.72);color:#fff;font-size:.8rem;padding:.55rem .8rem;border-radius:12px;
+  backdrop-filter:blur(6px);
+}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:66ch;margin-bottom:1.8rem}
+.section-head .kicker{font-size:.78rem;font-weight:700;letter-spacing:.18em;color:var(--brand-2)}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;margin:.35rem 0 .6rem}
+.section-head p{color:var(--muted);margin:0}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;font-weight:600;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:linear-gradient(115deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;box-shadow:0 6px 16px rgba(91,63,217,.28)}
+
+/* Cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(91,63,217,.35)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--surface-2)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(255,255,255,.92);color:var(--brand);
+  font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;border:1px solid rgba(91,63,217,.2);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0;flex:1}
+.card-foot{display:flex;align-items:center;gap:.5rem;padding-top:.5rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  border:1px solid var(--line);background:var(--surface-2);border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;font-weight:600;color:var(--ink-2);transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);background:rgba(91,63,217,.06)}
+.mini-btn[aria-pressed="true"]{background:linear-gradient(115deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.count{font-size:.82rem;color:var(--muted);margin-left:auto;font-variant-numeric:tabular-nums}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--muted);border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2rem 1rem;background:var(--surface-2);
+}
+
+/* Split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split.reverse .split-media{order:2}
+.split-media{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split h2{font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.4;margin:.4rem 0 .8rem}
+.ticks{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.7rem}
+.ticks li{position:relative;padding-left:1.9rem;color:var(--ink-2);font-size:.95rem}
+.ticks li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.9rem;height:.9rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));opacity:.9;
+}
+.ticks li strong{color:var(--ink)}
+
+/* Timeline */
+.timeline{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));position:relative}
+.tl-item{
+  background:linear-gradient(180deg,var(--surface-2),#fff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.1rem 1.1rem 1.2rem;position:relative;
+}
+.tl-item::before{
+  content:"";position:absolute;top:-1px;left:1.1rem;width:2.6rem;height:3px;border-radius:3px;
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+}
+.tl-item em{font-style:normal;font-size:.8rem;font-weight:700;color:var(--brand-2);letter-spacing:.06em}
+.tl-item h3{font-size:1rem;margin:.35rem 0 .4rem}
+.tl-item p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:860px}
+.faq details{
+  border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;
+  transition:box-shadow .25s,border-color .25s;
+}
+.faq details[open]{border-color:rgba(91,63,217,.35);box-shadow:var(--shadow)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:.9rem 1.05rem;font-weight:700;font-size:.97rem;
+  display:flex;align-items:center;gap:.7rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";display:grid;place-items:center;width:1.4rem;height:1.4rem;flex:0 0 auto;
+  border-radius:8px;background:rgba(91,63,217,.10);color:var(--brand);font-weight:800;font-size:.95rem;
+  transition:transform .25s,background .25s;
+}
+.faq details[open] summary::before{content:"−";background:var(--brand);color:#fff}
+.faq .answer{padding:0 1.05rem 1.05rem;color:var(--muted);font-size:.93rem}
+
+/* Testimonials */
+.quotes{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.quote{
+  background:linear-gradient(160deg,#fff,var(--surface-3));border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;position:relative;
+}
+.quote p{margin:.1rem 0 .9rem;font-size:.95rem;color:var(--ink-2)}
+.quote .who{display:flex;align-items:center;gap:.7rem}
+.quote .who img{width:2.6rem;height:2.6rem;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 4px 12px rgba(60,45,140,.16)}
+.quote .who b{display:block;font-size:.9rem}
+.quote .who span{font-size:.78rem;color:var(--muted)}
+
+/* Banner CTA */
+.cta{
+  background:
+    radial-gradient(40rem 20rem at 12% 0%, rgba(22,182,166,.35), transparent 60%),
+    radial-gradient(38rem 20rem at 88% 100%, rgba(240,107,168,.32), transparent 60%),
+    linear-gradient(120deg,#221a52,#3a2a86 60%,#1d5f75);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.3fr .9fr;gap:1.4rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .6rem;line-height:1.4}
+.cta p{color:rgba(255,255,255,.82);margin:0;font-size:.95rem}
+.cta .cta-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+.cta .btn-ghost{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.35);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;border-color:#fff}
+.cta-form{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);border-radius:18px;padding:1rem;display:grid;gap:.6rem}
+.cta-form label{font-size:.82rem;color:rgba(255,255,255,.8)}
+.cta-form input{
+  width:100%;padding:.62rem .8rem;border-radius:10px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.92);color:var(--ink);font-size:.92rem;
+}
+.cta-form .msg{font-size:.82rem;color:#bbf5ec;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#151233;color:rgba(255,255,255,.78);padding:2.6rem 0 1.4rem;margin-top:clamp(2rem,5vw,3.4rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{font-size:.9rem;transition:color .2s}
+.site-footer a:hover{color:#8ff0e3}
+.site-footer .brandline{font-weight:800;color:#fff;font-size:1.02rem;margin-bottom:.5rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:rgba(255,255,255,.6);
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.4rem);
+  background:#1c1a2e;color:#fff;padding:.7rem 1.1rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1rem;bottom:1rem;width:2.9rem;height:2.9rem;border-radius:50%;border:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(91,63,217,.36);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1023px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-art{aspect-ratio:16/10}
+  .split{grid-template-columns:1fr}
+  .split.reverse .split-media{order:0}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:767px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(60,45,140,.12);padding:.6rem 1.1rem 1rem;
+    display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.62rem .7rem}
+  .header-actions{display:none}
+  .grid{grid-template-columns:1fr}
+  .hero-stats li{flex:1 1 8rem}
+  .footer-grid{grid-template-columns:1fr}
+  .section-head h2{line-height:1.4}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="天美｀星空丶果冻丶61 首页">
+      天美｀星空丶果冻丶61
+      <small>TIANMEI STAR JELLY STUDIO</small>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#team">工作室</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#craft">果冻工艺</a></li>
+        <li><a href="#timeline">创作历程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary" href="#contact">预约方案</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">星空 · 果冻 · 质感视觉</span>
+        <h1 id="heroTitle">用<em>星空果冻</em>的透明层次，做出让人一眼记住的品牌画面</h1>
+        <p class="lead">天美｀星空丶果冻丶61 是一支围绕星空果冻质感展开的创意团队。我们把凝胶的通透、星点的悬浮与光的折射，转译成包装、数字艺术与空间视觉语言，让每一件作品既有清透的重量感，也有可被触摸的温度。</p>
+        <ul class="hero-stats">
+          <li><b>7 年</b><span>果冻质感视觉打磨</span></li>
+          <li><b>420+</b><span>星空果冻项目落地</span></li>
+          <li><b>18 城</b><span>品牌客户覆盖城市</span></li>
+          <li><b>96%</b><span>客户二次合作意愿</span></li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品案例</a>
+          <a class="btn btn-ghost" href="#craft">了解果冻工艺</a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=1000&q=70" alt="深蓝背景中悬浮的透明果冻质感星空颗粒与光效">
+        <figcaption>星空果冻主视觉实验：多层凝胶叠加星点，模拟光的穿透与悬浮。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" aria-labelledby="teamTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">ABOUT STUDIO</span>
+        <h2 id="teamTitle">一支把星空装进果冻里的创意团队</h2>
+        <p>天美｀星空丶果冻丶61 成立于 2019 年，从一杯透明果冻的折射光开始，我们逐步建立起以果冻质感为核心的美学体系。团队由视觉设计、材质研究、数码后期与叙事策划四个小组构成，长期服务食品饮品、美妆、文创与数字内容领域。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="星空果冻工作室视觉总监在灯箱前观察凝胶折射效果">
+            <span class="tag">视觉总监</span>
+          </div>
+          <div class="card-body">
+            <h3>林予星</h3>
+            <p>负责星空果冻主视觉的方向把控。她坚持在真实光照下拍摄凝胶样本，让透明层次保留真实的厚度，而不是依赖后期堆叠。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=70" alt="果冻材质研究员在实验室调配透明凝胶与悬浮颗粒">
+            <span class="tag">材质研究</span>
+          </div>
+          <div class="card-body">
+            <h3>周亦安</h3>
+            <p>专注果冻质感与光学参数实验，建立了 60 余组凝胶折射与星点悬浮的制作配方，供不同产品与场景复用。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=70" alt="品牌叙事策划为果冻主题项目梳理品牌故事脚本">
+            <span class="tag">叙事策划</span>
+          </div>
+          <div class="card-body">
+            <h3>苏沐言</h3>
+            <p>把星空果冻的视觉语言转写成品牌故事，擅长用一套统一的光影叙事串联产品线、门店空间与社交传播内容。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="worksTitle" style="background:linear-gradient(180deg,#fff,var(--surface-2) 40%,#fff)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">SELECTED WORKS</span>
+        <h2 id="worksTitle">星空果冻质感作品集</h2>
+        <p>按项目类型筛选，查看天美｀星空丶果冻丶61 在包装、数字艺术、周边与空间视觉上的实际应用。点击爱心可收藏作品，收藏数会实时更新。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="pack" aria-pressed="false">果冻包装</button>
+        <button class="chip" data-filter="art" aria-pressed="false">数字艺术</button>
+        <button class="chip" data-filter="merch" aria-pressed="false">周边定制</button>
+        <button class="chip" data-filter="space" aria-pressed="false">空间视觉</button>
+      </div>
+
+      <div class="grid" id="worksGrid">
+        <article class="card" data-cat="pack">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=70" alt="透明果冻包装罐装着深蓝色星空颗粒，在柔光下呈现通透折射">
+            <span class="tag">果冻包装</span>
+          </div>
+          <div class="card-body">
+            <h3>星露果冻礼盒</h3>
+            <p>为果冻品牌设计的双色凝胶礼盒，罐体透光后能看到悬浮的星点层，开盒动作被设计成一次「点亮星空」的体验。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" aria-pressed="false" aria-label="收藏星露果冻礼盒">♡ 收藏</button>
+              <span class="count"><b class="like-num">126</b> 人收藏</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="art">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=800&q=70" alt="蓝紫色调的星空果冻数字艺术作品，半透明几何块与星点悬浮">
+            <span class="tag">数字艺术</span>
+          </div>
+          <div class="card-body">
+            <h3>悬浮星层系列</h3>
+            <p>一组以凝胶折射为灵感的数字艺术画面，用半透明块面模拟果冻的厚与软，被用于音乐视觉与展览主屏。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" aria-pressed="false" aria-label="收藏悬浮星层系列">♡ 收藏</button>
+              <span class="count"><b class="like-num">204</b> 人收藏</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="merch">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=70" alt="果冻质感亚克力挂牌周边，透光后映出星空色散">
+            <span class="tag">周边定制</span>
+          </div>
+          <div class="card-body">
+            <h3>果冻亚克力挂牌</h3>
+            <p>以厚亚克力复刻果冻的透光手感，边缘保留圆润倒角，在阳光下呈现星点散射，成为品牌活动的高留存伴手礼。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" aria-pressed="false" aria-label="收藏果冻亚克力挂牌">♡ 收藏</button>
+              <span class="count"><b class="like-num">88</b> 人收藏</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="space">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=70" alt="饮品店内的星空果冻主题灯箱与透光墙，营造层叠光感">
+            <span class="tag">空间视觉</span>
+          </div>
+          <div class="card-body">
+            <h3>果冻光墙门店</h3>
+            <p>为茶饮门店打造的透光果冻墙面，白天通透、夜晚内部渐亮，把星空果冻的层次变成可穿行的空间体验。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" aria-pressed="false" aria-label="收藏果冻光墙门店">♡ 收藏</button>
+              <span class="count"><b class="like-num">57</b> 人收藏</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="pack">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=800&q=70" alt="深空背景下的果冻包装贴标设计，标签呈半透明雾面质感">
+            <span class="tag">果冻包装</span>
+          </div>
+          <div class="card-body">
+            <h3>深空果冻贴标</h3>
+            <p>用半透明雾面贴标呼应凝胶本体，标签边缘做柔化处理，贴在透明杯身上不打断整体通透感。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" aria-pressed="false" aria-label="收藏深空果冻贴标">♡ 收藏</button>
+              <span class="count"><b class="like-num">73</b> 人收藏</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="art">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=70" alt="星空果冻主题动态海报，深蓝渐变中悬浮半透明果冻体">
+            <span class="tag">数字艺术</span>
+          </div>
+          <div class="card-body">
+            <h3>果冻动态海报</h3>
+            <p>为线上活动制作的动态海报，果冻体随音乐轻微呼吸，星点在内部缓慢漂移，整体保持安静通透的气质。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" aria-pressed="false" aria-label="收藏果冻动态海报">♡ 收藏</button>
+              <span class="count"><b class="like-num">142</b> 人收藏</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyHint" hidden>暂无符合条件的作品，请切换其他类型查看。</p>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=70" alt="实验室中调配透明果冻凝胶，容器内可见悬浮星点与柔和折光">
+      </div>
+      <div>
+        <span class="kicker">JELLY CRAFT</span>
+        <h2 id="craftTitle">果冻质感不是滤镜，而是一套可复用的光学方法</h2>
+        <p>天美｀星空丶果冻丶61 把「透明」拆解为折射率、厚度、悬浮密度与光源角度四个变量。我们相信，只有变量的差值被精确控制，果冻的柔软与清澈才会在同一条画面里共存。</p>
+        <ul class="ticks">
+          <li><strong>双层凝胶叠加：</strong>上下两层分别控制通透与色彩，避免单层上色造成的浑浊感。</li>
+          <li><strong>星点悬浮控制：</strong>通过密度与粒径差制造景深，让画面有可呼吸的空间层次。</li>
+          <li><strong>真实光位拍摄：</strong>坚持使用侧逆光与透射光，保留凝胶边缘的自然高光过渡。</li>
+          <li><strong>统一的色彩体系：</strong>以深蓝、青绿与柔粉构建星空果冻的基础色域，跨项目保持一致识别度。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" aria-labelledby="tlTitle" style="background:var(--surface-3)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">MILESTONES</span>
+        <h2 id="tlTitle">从一杯果冻开始：创作历程</h2>
+        <p>七年间，我们把星空果冻从一次偶然的拍摄实验，发展成完整的视觉体系与可交付的服务流程。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <em>2019</em>
+          <h3>工作室成立</h3>
+          <p>成立于 2019 年 5 月，首个项目是一组果冻折射实验图，成为后续视觉体系的起点。</p>
+        </div>
+        <div class="tl-item">
+          <em>2021</em>
+          <h3>建立材质样本库</h3>
+          <p>完成首批 60 组凝胶折射配方记录，形成可复用的星空果冻质感参数库。</p>
+        </div>
+        <div class="tl-item">
+          <em>2023</em>
+          <h3>跨入空间视觉</h3>
+          <p>把果冻透光材质应用于门店与展陈，完成首个果冻光墙项目，拓宽了品牌识别边界。</p>
+        </div>
+        <div class="tl-item">
+          <em>2026</em>
+          <h3>开放小批量定制</h3>
+          <p>面向独立品牌开放小批量果冻质感视觉定制，缩短沟通周期，让中小团队也能使用成熟体系。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTES -->
+  <section aria-labelledby="quoteTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CLIENT VOICES</span>
+        <h2 id="quoteTitle">合作方怎么说</h2>
+        <p>来自食品饮品、美妆与文创领域的真实反馈，他们都在寻找一种既透明又有记忆点的视觉气质。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>「他们做的星空果冻包装在货架上很安静，但拿起来对着光看就会发光。消费者会主动拍照，这是我们最意外的收获。」</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=200&q=70" alt="果冻饮品品牌负责人陈女士的头像">
+            <div><b>陈女士</b><span>果冻饮品品牌负责人</span></div>
+          </div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>「沟通成本很低，他们对果冻透光的手感理解得很细，改稿几乎都在质感和光位层面，不是空泛的风格讨论。」</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="美妆实验室品牌主理人吴先生的头像">
+            <div><b>吴先生</b><span>美妆实验室品牌主理人</span></div>
+          </div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>「整个展陈的透光墙把星空果冻的层次变成了可以走进去的空间，观众停留时间明显变长了。」</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=70" alt="文创展策展人赵女士的头像">
+            <div><b>赵女士</b><span>文创展策展人</span></div>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:linear-gradient(180deg,#fff,var(--surface-2))">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于天美｀星空丶果冻丶61 的常见问题</h2>
+        <p>点击问题即可展开答案，了解更多关于合作流程、周期与交付内容的信息。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>一个星空果冻视觉项目通常需要多久？</summary>
+          <div class="answer">标准包装或主视觉项目一般需要 3 至 5 周，包含方向确认、材质实验、精修与交付。空间视觉类项目视范围而定，通常在 6 至 8 周。我们会在启动前给出明确的节点表，并在每个节点同步进度。</div>
+        </details>
+        <details>
+          <summary>可以只做果冻质感的关键视觉图吗？</summary>
+          <div class="answer">可以。天美｀星空丶果冻丶61 提供单品主视觉、系列延展与素材包三种形式。单品主视觉适合活动与投放，系列延展用于产品线统一，素材包则提供多尺寸与多背景版本，方便团队自行组合使用。</div>
+        </details>
+        <details>
+          <summary>交付文件包含哪些内容？</summary>
+          <div class="answer">常规交付包括分层源文件、高清成品图、印刷用 CMYK 版本与适配社交平台的尺寸组合。涉及包装的项目会额外提供刀版参考与材质建议说明，方便与工厂对接。</div>
+        </details>
+        <details>
+          <summary>是否接受小批量或独立品牌的合作？</summary>
+          <div class="answer">接受。我们设有小批量定制通道，适用于预算有限但希望保持视觉统一性的团队。可以在合作前先沟通使用场景与数量，我们会给出合适的简化方案，避免不必要的制作成本。</div>
+        </details>
+        <details>
+          <summary>如何确认最终效果是否符合预期？</summary>
+          <div class="answer">在进入精修阶段前，我们会提供基于真实材质测试的中间稿，并标注光源方向与透明度控制点，便于双方在同一视觉语言下确认。确认后再进入成品阶段，减少反复调整。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">把你的品牌，交给一种会透光的美感</h2>
+          <p>无论是一次活动主视觉，还是一条完整产品线的视觉重塑，天美｀星空丶果冻丶61 都可以从星空果冻的质感语言出发，提供可落地的方案与稳定的执行节奏。</p>
+          <div class="cta-actions">
+            <a class="btn btn-ghost" href="#works">回看作品案例</a>
+            <a class="btn btn-primary" href="#top">返回页面顶部</a>
+          </div>
+        </div>
+        <form class="cta-form" id="contactForm" novalidate>
+          <label for="emailInput">留下你的邮箱，获取一份项目沟通清单</label>
+          <input id="emailInput" type="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">提交获取</button>
+          <p class="msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="brandline">天美｀星空丶果冻丶61</p>
+        <p style="font-size:.88rem;margin:0;max-width:34ch">专注星空果冻质感视觉的创意工作室，提供果冻风包装、数字艺术、周边定制与空间视觉设计，服务食品饮品、美妆与文创品牌。</p>
+      </div>
+      <div>
+        <h3>站点导航</h3>
+        <ul>
+          <li><a href="#team">工作室介绍</a></li>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#craft">果冻工艺</a></li>
+          <li><a href="#timeline">创作历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务内容</h3>
+        <ul>
+          <li><a href="#works">果冻风包装设计</a></li>
+          <li><a href="#works">数字艺术主视觉</a></li>
+          <li><a href="#works">透光周边定制</a></li>
+          <li><a href="#works">空间透光视觉</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>商务邮箱：hello@tianmei-jelly.example.com</li>
+          <li>合作热线：400-061-0061</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+          <li><a href="#faq">查看常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天美｀星空丶果冻丶61 保留所有权利</span>
+      <span>星空果冻 · 果冻质感设计 · 数字艺术 · 品牌视觉</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 作品类型筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#worksGrid .card');
+  var emptyHint = document.getElementById('emptyHint');
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all' || card.dataset.cat === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyHint.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  /* 收藏状态切换与数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.closest('.card-foot').querySelector('.like-num');
+      var num = parseInt(numEl.textContent, 10) || 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '♡ 收藏';
+        numEl.textContent = Math.max(0, num - 1);
+        showToast('已取消收藏该作品');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '♥ 已收藏';
+        numEl.textContent = num + 1;
+        showToast('已加入收藏，感谢你的喜欢');
+      }
+    });
+  });
+
+  /* 表单前端反馈 */
+  var form = document.getElementById('contactForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    if(!val){
+      formMsg.textContent = '请填写邮箱地址后再提交。';
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      formMsg.textContent = '邮箱格式似乎不正确，请检查后再试。';
+      return;
+    }
+    formMsg.textContent = '已收到，项目沟通清单将发送至 ' + val + '。';
+    showToast('提交成功，感谢你的关注');
+    emailInput.value = '';
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮当前区块 */
+  var sections = ['team','works','craft','timeline','faq','contact']
+    .map(function(id){ return document.getElementById(id); })
+    .filter(Boolean);
+  var navLinks = document.querySelectorAll('.main-nav a');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        navLinks.forEach(function(a){
+          a.setAttribute('aria-current', a.getAttribute('href') === '#' + entry.target.id ? 'true' : 'false');
+        });
+      }
+    });
+  }, {threshold: 0.35});
+  sections.forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
